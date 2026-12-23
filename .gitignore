@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+demo-video-draft.mp4
+.env
+.env.*
+!.env.example

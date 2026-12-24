@@ -31,7 +31,7 @@ Three support agents share one Meko datapack:
   server stopped again after the run. (An earlier 19 December run
   reported a different per-search figure; use the 23 December number.)
 - Knowledge base added 19 December 2026 (evening): three support runbooks
-  in `runbooks/` (label printer, stock sync, failed refund) uploaded to
+  in `runbooks/` (courier label printing, stock desync, failed refund) uploaded to
   the datapack, all indexed COMPLETED; a differently worded refund
   question retrieved the refund runbook chunk (rerank score 0.942).
   Demo video script (<5 min) drafted in `DEMO_SCRIPT.md`. Tests still
@@ -45,11 +45,14 @@ python3 app.py "label kurir tidak tercetak, apa solusinya?"
 python3 -c "import sys; sys.path.insert(0,'tests'); sys.path.insert(0,'.'); import test_app; [getattr(test_app,n)() for n in dir(test_app) if n.startswith('test_')]"
 ```
 
-## Still to do before submission (deadline 17 Jan 2027 23:59 PT)
+## Demo
 
-1. HackerEarth registration (parked; build does not wait on it).
-2. Public GitHub repo (package checked 20 December 2026, no credentials
-   in source; checklist in `SUBMISSION.md`), demo video under 5 minutes
-   (script ready in `DEMO_SCRIPT.md`).
-3. Internal target: submit before 15 Jan 2027 so Literacy phase 1
-   (closes 20 Jan 2027 06:59 WIB) keeps the final days.
+Demo video (2:51, English narration and subtitles): Never Solve It Twice
+shows the three agents reusing a verified fix from shared Meko memory,
+the human-correction flow, and the locked token figure above. The video
+URL is in the HackerEarth submission.
+
+## Submission
+
+ContextCon deadline: 17 January 2027, 23:59 PT (18 January 2027, 14:59 WIB).
+This repository is the public source for the entry.
